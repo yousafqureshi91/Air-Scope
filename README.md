@@ -190,3 +190,9 @@ python -m streamlit run dashboard/app.py
 **Purpose:** Air Quality Monitoring and Pollution Trend Analysis
 
 **Turning Air Quality Data into Actionable Insights.**
+
+## Dashboard Preview
+
+Here is a screenshot of the Air Scope interactive dashboard:
+
+![Air Scope Dashboard](screenshots/dashboard SS.png)
